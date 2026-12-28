@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f4c81"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <circle cx="680" cy="90" r="110" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="120" cy="360" r="140" fill="rgba(255,255,255,0.08)"/>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700">С наступающим Новым годом!</text>
+  <text x="50%" y="59%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-family="Inter, Arial, sans-serif" font-size="22">ГБУ РО «БСМЭ» • 2026</text>
+</svg>
