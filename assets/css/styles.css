@@ -296,10 +296,21 @@ a:hover {
   box-shadow: 0 4px 12px rgba(15, 76, 129, 0.08);
   transform: translateY(-1px);
 }
+.nav-dropdown {
+  position: relative;
+}
+.nav-dropdown::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 10px;
+}
 .nav-dropdown-menu {
   display: none;
   position: absolute;
-  top: calc(100% + 6px);
+  top: 100%;
   left: 0;
   min-width: 270px;
   background: rgba(255, 255, 255, 0.92);
@@ -312,13 +323,9 @@ a:hover {
   padding: 8px;
   z-index: 200;
 }
-.nav-dropdown:hover .nav-dropdown-menu {
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
   display: block;
-}
-.nav-dropdown-menu a {
-  border-radius: 8px;
-  padding: 9px 12px;
-  font-weight: 400;
 }
 
 /* Main Content */
